@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "10.0.16",
+  "versionCode": 17,
+  "versionName": "10.0.17",
   "url": "https://raw.githubusercontent.com/satxzy/villain-app/main/New-apk/VILLAIN-CRASH-NEW-VERSION.apk",
-  "notes": "banyak pengubahan di apk ini kalo gabisa diinstall hapus apk lama dulu",
+  "notes": "penambahan spam otp",
   "mandatory": true
 }
